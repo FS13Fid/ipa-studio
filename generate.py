@@ -681,6 +681,13 @@ def inspect_ipa(ipa_path, download_url, ipa_filename=None):
 
         ai_info = classify_app(name, bundle_id, meta_data, is_unsigned)
 
+        if is_unsigned:
+            description = f"Чистый неподписанный IPA-пакет приложения {name}. Для установки на iPhone/iPad требуется подписать его."
+        elif bundle_id in KNOWN_SIGNED_BUNDLES:
+            description = f"Подписанный IPA приложения {name}. Установка через Safari зависит от проверки подписи iOS."
+        else:
+            description = f"Приложение {name} выгружено из учетной записи {account_email}."
+
         return {
             "name": name,
             "version": str(version),
@@ -700,7 +707,7 @@ def inspect_ipa(ipa_path, download_url, ipa_filename=None):
             "isDisguised": ai_info["isDisguised"],
             "aiVerdict": ai_info["aiVerdict"],
             "manifestUrl": f"{BASE_URL}/manifests/{manifest_filename}",
-            "description": f"Чистый неподписанный IPA-пакет приложения {name}. Для установки на iPhone/iPad требуется подписать через Scarlet, ESign, AltStore, Sideloadly, TrollStore или личный сертификат." if is_unsigned else f"Приложение {name} выгружено из учетной записи {account_email}."
+            "description": description
         }
 
 def fetch_releases(repo, token=None):
