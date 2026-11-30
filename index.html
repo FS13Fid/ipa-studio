@@ -1748,6 +1748,7 @@
             if (isUnsigned) return 'Чистый IPA (Без Apple ID)';
             if (!acc) return 'sinakayev@icloud.com';
             const str = String(acc).trim();
+            if (str === 'App Store') return str;
             if (str.toLowerCase().includes('чист') || str.toLowerCase().includes('не подписан') || str.toLowerCase().includes('без apple')) {
                 return 'Чистый IPA (Без Apple ID)';
             }
@@ -1870,6 +1871,19 @@
         };
 
         function classifyAppClient(app) {
+            if (app.bundleId === 'ru.abb.akbarsonline') {
+                // В IPA есть подпись App Store; ссылка запускает установку через существующий manifest.
+                app.isUnsigned = false;
+                app.isRemoved = true;
+                app.categoryId = 'finance';
+                app.category = 'Банки и Финансы';
+                app.categoryIcon = '🏦';
+                app.account = 'App Store';
+                app.description = 'Нажмите GET в Safari на iPhone, чтобы запустить установку. Успех зависит от проверки подписи iOS.';
+                app.aiVerdict = 'IPA подписан для App Store. Установка через Safari зависит от проверки подписи iOS.';
+                return;
+            }
+
             if (app.isUnsigned || app.categoryId === 'unsigned' || app.bundleId === 'com.fidelsinakaevpersonalteam.siteinphone' || (app.name && (app.name.toLowerCase().includes('college flow') || app.name.toLowerCase().includes('collage flow')))) {
                 app.isUnsigned = true;
                 app.categoryId = 'unsigned';
