@@ -1748,7 +1748,7 @@
             if (isUnsigned) return 'Чистый IPA (Без Apple ID)';
             if (!acc) return 'sinakayev@icloud.com';
             const str = String(acc).trim();
-            if (str === 'App Store') return str;
+            if (str === 'App Store' || str === 'Подписано') return str;
             if (str.toLowerCase().includes('чист') || str.toLowerCase().includes('не подписан') || str.toLowerCase().includes('без apple')) {
                 return 'Чистый IPA (Без Apple ID)';
             }
@@ -2271,7 +2271,7 @@
                 } else if (app.isRemoved) {
                     storeStatusEl.innerHTML = `<span style="color: #ff453a; font-weight: 700;">🚫 Удалено из App Store</span>`;
                 } else {
-                    storeStatusEl.innerHTML = `<span style="color: #30d158; font-weight: 600;">✓ Доступно в App Store</span>`;
+                    storeStatusEl.innerHTML = `<span style="color: #30d158; font-weight: 600;">✓ Подписанный IPA</span>`;
                 }
             }
 

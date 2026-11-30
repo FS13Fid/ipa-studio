@@ -60,6 +60,18 @@ KNOWN_TITLES = {
     "ru.nadoiaccount": "Учёт надоя"
 }
 
+# IPA с подтверждённой подписью, у которых генератор не всегда видит Apple ID в метаданных.
+KNOWN_SIGNED_BUNDLES = {
+    "com.inv.gen",
+    "com.vk.mail",
+    "com.music.vk",
+    "ru.abb.akbarsonline",
+    "am.helix.Delivery-Club",
+    "ru.mobile.timob",
+    "ru.nadoiaccount",
+    "ru.yoo.money",
+}
+
 def format_size(bytes_num):
     for unit in ['Б', 'КБ', 'МБ', 'ГБ']:
         if bytes_num < 1024.0:
@@ -597,11 +609,13 @@ def inspect_ipa(ipa_path, download_url, ipa_filename=None):
         is_unsigned = False
         if "siteinphone" in bundle_id or "college" in ipa_filename.lower():
             is_unsigned = True
-        elif not has_itunes_meta and not extract_account_email(ipa_filename):
+        elif bundle_id not in KNOWN_SIGNED_BUNDLES and not has_itunes_meta and not account_email:
             is_unsigned = True
 
         if is_unsigned:
             account_email = "Чистый IPA (Без Apple ID)"
+        elif bundle_id in KNOWN_SIGNED_BUNDLES:
+            account_email = "Подписано"
 
         print(f"-> {name} ({bundle_id}, v{version}) | Apple ID: {account_email} | Unsigned: {is_unsigned}")
 
