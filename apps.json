@@ -4,10 +4,10 @@
     "version": "1.2",
     "bundleId": "com.advancy.app",
     "account": "sinakayev@icloud.com",
-    "size": "232.8 МБ",
+    "size": "232.9 МБ",
     "minIos": "16.0",
-    "icon": "https://fs13fid.github.io/ipa-studio/icons/com.advancy.app.png?t=1794135473",
-    "downloadUrl": "https://github.com/FS13Fid/ipa-studio/releases/download/v1.0/Advance.1.2.ipa",
+    "icon": "https://fs13fid.github.io/ipa-studio/icons/com.advancy.app.png?t=1796119668",
+    "downloadUrl": "https://github.com/FS13Fid/ipa-studio/releases/download/v1.0/-._._1.2_iOS_16.0%2B.ipa",
     "categoryId": "finance",
     "category": "Банки и Финансы",
     "categoryIcon": "🏦",
@@ -102,7 +102,7 @@
     "isDisguised": false,
     "aiVerdict": "✨ Нейросетевой анализ: Неподписанный чистый .IPA пакет (College Flow). Не имеет привязки к Apple ID и требует подписания через Scarlet, ESign, AltStore, Sideloadly, TrollStore или личный сертификат разработчика.",
     "manifestUrl": "https://fs13fid.github.io/ipa-studio/manifests/com.fidelsinakaevpersonalteam.siteinphone.plist",
-    "description": "Чистый неподписанный IPA-пакет приложения College Flow. Для установки на iPhone/iPad требуется подписать через Scarlet, ESign, AltStore, Sideloadly, TrollStore или личный сертификат."
+    "description": "Чистый неподписанный IPA-пакет приложения College Flow. Для установки на iPhone/iPad требуется подписать его."
   },
   {
     "name": "DocStorage",
@@ -195,19 +195,19 @@
     "account": "Подписано",
     "size": "507.4 МБ",
     "minIos": "15.0",
-    "icon": "https://fs13fid.github.io/ipa-studio/icons/com.inv.gen.png?t=1794135473",
+    "icon": "https://fs13fid.github.io/ipa-studio/icons/com.inv.gen.png?t=1796119668",
     "downloadUrl": "https://github.com/FS13Fid/ipa-studio/releases/download/v1.0/_._._._17.6.1_iOS_15.0%2B.ipa",
     "categoryId": "finance",
     "category": "Банки и Финансы",
     "categoryIcon": "🏦",
     "isRemoved": true,
     "isUnsigned": false,
-    "realName": "Online",
-    "maskName": "",
-    "isDisguised": false,
-    "aiVerdict": "IPA приложения Online подписан. Установка через Safari зависит от проверки подписи iOS.",
+    "realName": "СберБанк Онлайн",
+    "maskName": "Online",
+    "isDisguised": true,
+    "aiVerdict": "✨ Нейросетевой анализ: Официальный клиент СберБанк Онлайн (v17.6.1, 507 МБ). Выпущен под нейтральным именем «Online» сторонним разработчиком. Включает полный доступ к счетам, картам, СБП и переводам Сбера.",
     "manifestUrl": "https://fs13fid.github.io/ipa-studio/manifests/com.inv.gen.plist",
-    "description": "Нажмите GET в Safari на iPhone, чтобы запустить установку Online. Успех зависит от проверки подписи iOS."
+    "description": "Подписанный IPA приложения Online. Установка через Safari зависит от проверки подписи iOS."
   },
   {
     "name": "Ozon fresh",
@@ -394,9 +394,9 @@
     "realName": "VK Mail",
     "maskName": "",
     "isDisguised": false,
-    "aiVerdict": "IPA приложения VK Mail подписан. Установка через Safari зависит от проверки подписи iOS.",
+    "aiVerdict": "Приложение VK Mail проверено AI каталогом.",
     "manifestUrl": "https://fs13fid.github.io/ipa-studio/manifests/com.vk.mail.plist",
-    "description": "Нажмите GET в Safari на iPhone, чтобы запустить установку VK Mail. Успех зависит от проверки подписи iOS."
+    "description": "Подписанный IPA приложения VK Mail. Установка через Safari зависит от проверки подписи iOS."
   },
   {
     "name": "VK Messenger",
@@ -457,9 +457,9 @@
     "realName": "VK Музыка",
     "maskName": "",
     "isDisguised": false,
-    "aiVerdict": "IPA приложения VK Музыка подписан. Установка через Safari зависит от проверки подписи iOS.",
+    "aiVerdict": "Приложение VK Музыка проверено AI каталогом.",
     "manifestUrl": "https://fs13fid.github.io/ipa-studio/manifests/com.music.vk.plist",
-    "description": "Нажмите GET в Safari на iPhone, чтобы запустить установку VK Музыка. Успех зависит от проверки подписи iOS."
+    "description": "Подписанный IPA приложения VK Музыка. Установка через Safari зависит от проверки подписи iOS."
   },
   {
     "name": "Yaqin Messenger",
@@ -507,7 +507,7 @@
     "name": "Ак Барс Банк",
     "version": "3.156.0",
     "bundleId": "ru.abb.akbarsonline",
-    "account": "App Store",
+    "account": "Подписано",
     "size": "216.8 МБ",
     "minIos": "12.0",
     "icon": "https://fs13fid.github.io/ipa-studio/icons/ru.abb.akbarsonline.png?v=3.156.0",
@@ -520,9 +520,9 @@
     "realName": "Ак Барс Банк",
     "maskName": "",
     "isDisguised": false,
-    "aiVerdict": "IPA приложения Ак Барс Банк подписан. Установка через Safari зависит от проверки подписи iOS.",
+    "aiVerdict": "Приложение Ак Барс Банк было удалено из App Store.",
     "manifestUrl": "https://fs13fid.github.io/ipa-studio/manifests/ru.abb.akbarsonline.plist",
-    "description": "Нажмите GET в Safari на iPhone, чтобы запустить установку Ак Барс Банк. Успех зависит от проверки подписи iOS."
+    "description": "Подписанный IPA приложения Ак Барс Банк. Установка через Safari зависит от проверки подписи iOS."
   },
   {
     "name": "ВКонтакте",
@@ -567,6 +567,48 @@
     "description": "Приложение Вкусно — и точка выгружено из учетной записи sinakayev@icloud.com."
   },
   {
+    "name": "Вкусняшка",
+    "version": "1.0.4",
+    "bundleId": "com.hvosty.app",
+    "account": "kkrhdbf@hi2.in",
+    "size": "690.7 МБ",
+    "minIos": "17.6",
+    "icon": "https://fs13fid.github.io/ipa-studio/icons/com.hvosty.app.png?v=1.0.4",
+    "downloadUrl": "https://github.com/FS13Fid/ipa-studio/releases/download/v1.0/_._1.0.4_iOS_17.6%2B_kkrhdbf%40hi2.in.ipa",
+    "categoryId": "social",
+    "category": "Соцсети и Медиа",
+    "categoryIcon": "💬",
+    "isRemoved": false,
+    "isUnsigned": false,
+    "realName": "Вкусняшка",
+    "maskName": "",
+    "isDisguised": false,
+    "aiVerdict": "Приложение Вкусняшка проверено AI каталогом.",
+    "manifestUrl": "https://fs13fid.github.io/ipa-studio/manifests/com.hvosty.app.plist",
+    "description": "Приложение Вкусняшка выгружено из учетной записи kkrhdbf@hi2.in."
+  },
+  {
+    "name": "Во дворе",
+    "version": "1.0.5",
+    "bundleId": "ru.dvor.app",
+    "account": "kkrhdbf@hi2.in",
+    "size": "689.4 МБ",
+    "minIos": "17.6",
+    "icon": "https://fs13fid.github.io/ipa-studio/icons/ru.dvor.app.png?v=1.0.5",
+    "downloadUrl": "https://github.com/FS13Fid/ipa-studio/releases/download/v1.0/_._._1.0.5_iOS_17.6%2B_kkrhdbf%40hi2.in.ipa",
+    "categoryId": "social",
+    "category": "Соцсети и Медиа",
+    "categoryIcon": "💬",
+    "isRemoved": false,
+    "isUnsigned": false,
+    "realName": "Во дворе",
+    "maskName": "",
+    "isDisguised": false,
+    "aiVerdict": "Приложение Во дворе проверено AI каталогом.",
+    "manifestUrl": "https://fs13fid.github.io/ipa-studio/manifests/ru.dvor.app.plist",
+    "description": "Приложение Во дворе выгружено из учетной записи kkrhdbf@hi2.in."
+  },
+  {
     "name": "Вози Ozon",
     "version": "1.63.0",
     "bundleId": "ru.ozon.shipping",
@@ -604,9 +646,9 @@
     "realName": "Деливери",
     "maskName": "",
     "isDisguised": false,
-    "aiVerdict": "IPA приложения Деливери подписан. Установка через Safari зависит от проверки подписи iOS.",
+    "aiVerdict": "Приложение Деливери проверено AI каталогом.",
     "manifestUrl": "https://fs13fid.github.io/ipa-studio/manifests/am.helix.Delivery-Club.plist",
-    "description": "Нажмите GET в Safari на iPhone, чтобы запустить установку Деливери. Успех зависит от проверки подписи iOS."
+    "description": "Подписанный IPA приложения Деливери. Установка через Safari зависит от проверки подписи iOS."
   },
   {
     "name": "Купер",
@@ -772,9 +814,9 @@
     "realName": "Т-Мобайл",
     "maskName": "",
     "isDisguised": false,
-    "aiVerdict": "IPA приложения Т-Мобайл подписан. Установка через Safari зависит от проверки подписи iOS.",
+    "aiVerdict": "Приложение Т-Мобайл проверено AI каталогом.",
     "manifestUrl": "https://fs13fid.github.io/ipa-studio/manifests/ru.mobile.timob.plist",
-    "description": "Нажмите GET в Safari на iPhone, чтобы запустить установку Т-Мобайл. Успех зависит от проверки подписи iOS."
+    "description": "Подписанный IPA приложения Т-Мобайл. Установка через Safari зависит от проверки подписи iOS."
   },
   {
     "name": "Учёт надоя",
@@ -790,12 +832,12 @@
     "categoryIcon": "🏦",
     "isRemoved": true,
     "isUnsigned": false,
-    "realName": "Учёт надоя",
-    "maskName": "",
-    "isDisguised": false,
-    "aiVerdict": "IPA приложения Учёт надоя подписан. Установка через Safari зависит от проверки подписи iOS.",
+    "realName": "Россельхозбанк (Учёт надоя)",
+    "maskName": "Учёт надоя",
+    "isDisguised": true,
+    "aiVerdict": "✨ Нейросетевой анализ (Gemini / DeepSeek): Замаскированное приложение Россельхозбанка (РСХБ), выпущенное под видом сельскохозяйственного учета надоя молока для обхода санкций App Store.",
     "manifestUrl": "https://fs13fid.github.io/ipa-studio/manifests/ru.nadoiaccount.plist",
-    "description": "Нажмите GET в Safari на iPhone, чтобы запустить установку Учёт надоя. Успех зависит от проверки подписи iOS."
+    "description": "Подписанный IPA приложения Учёт надоя. Установка через Safari зависит от проверки подписи iOS."
   },
   {
     "name": "Экстранет Ozon Travel",
@@ -851,14 +893,14 @@
     "categoryId": "finance",
     "category": "Банки и Финансы",
     "categoryIcon": "🏦",
-    "isRemoved": false,
+    "isRemoved": true,
     "isUnsigned": false,
     "realName": "ЮMoney",
     "maskName": "",
     "isDisguised": false,
-    "aiVerdict": "IPA приложения ЮMoney подписан. Установка через Safari зависит от проверки подписи iOS.",
+    "aiVerdict": "Приложение ЮMoney было удалено из App Store.",
     "manifestUrl": "https://fs13fid.github.io/ipa-studio/manifests/ru.yoo.money.plist",
-    "description": "Нажмите GET в Safari на iPhone, чтобы запустить установку ЮMoney. Успех зависит от проверки подписи iOS."
+    "description": "Подписанный IPA приложения ЮMoney. Установка через Safari зависит от проверки подписи iOS."
   },
   {
     "name": "Яндекс Банк",
